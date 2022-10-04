@@ -167,10 +167,26 @@ _For more examples, please refer to the [Documentation](https://example.com)_
 <!-- ROADMAP -->
 ## Roadmap
 
-- [ ] Feature 1
-- [ ] Feature 2
-- [ ] Feature 3
-    - [ ] Nested Feature
+End of September:
+- Agree on a frontend design
+- Agree on and transfer all data to server
+- Create a better onboarding guide
+
+End of October:
+- Create scripts that predict glacier mass based on scientific models
+- Display satellite data from OpenGeo API
+- Improve API
+- Bug fixes
+
+End of November:
+- Continue to refine October goals and begin implementation of December goals
+
+End of December
+- Implement and display glacier mass predictions on app
+- UI update
+- Display satellite images with highlights on app for each glacier
+- Deploy* (BIIIIIIG astrix) 
+
 
 See the [open issues](https://github.com/dinobenj/GlacierProject/issues) for a full list of proposed features (and known issues).
 
