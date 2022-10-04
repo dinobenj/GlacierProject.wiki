@@ -86,7 +86,7 @@
 
 Current Features include:
 
- * Filtering by country and display a glaciers location on a map 
+ * Filtering by country and displaying the location of a glacier on a map 
  * Displaying mass change data based on recordings by the WGMS 
  * Downloading CSV files of data 
 
@@ -109,7 +109,7 @@ Current Features include:
 <!-- GETTING STARTED -->
 ## Getting Started
 
-To get a local copy up and running follow these simple example steps.
+To get a local copy up and running, follow these simple example steps.
 
 ### Prerequisites
  * GitHub Desktop: used to assess repository for cloning, branching, etc.
@@ -123,11 +123,11 @@ To get a local copy up and running follow these simple example steps.
  	* Download at:
  	* https://archive.linux.duke.edu/cran/bin/windows/base/ OR
  	* Any other link under USA at https://cran.r-project.org/mirrors.html	 
- * Rstudio: used for compiling and running code
+ * RStudio: used for compiling and running code
  	* Download at https://www.rstudio.com/products/rstudio/download/#download 
-* 7zip: used to unzip starter files you will be provided 
+* 7-Zip: used to unzip the starter files you'll be provided 
  	* Download at https://www.7-zip.org/download.html
- 	* Files can be found in the Discord
+ 	* Files can be found in [the Discord:](https://discord.com/channels/1020185003864358942/1020185004313161760/1020446411709493359) 
  * Node
  	* Check if Node is installed & version in command prompt
 	  ```sh
@@ -141,13 +141,13 @@ To get a local copy up and running follow these simple example steps.
 1. Ask project lead to add a new contributor to the repository
 2. Install and unzip .7z starter files
 	* Store anywhere that is easy and convenient to access (i.e. desktop)
-3. Open Rstudio and access unzipped files
+3. Open RStudio and access unzipped files
 4. Set working directory to the folder storing all program files
 	* Session --> Set Working Directory --> Choose Directory --> Set as Working Directory
 5. Change paths in test_with_all_glaciers to path FROM your working directory
 6. Run test_with_all_glaciers first to get data together
 7. Run (Ctrl + A, Ctrl + Enter)
-	* Install additional libraries as needed upon request by Rstudio
+	* Install additional libraries as needed upon request by RStudio
 8. Update line 32 to gmap_data <- sub_data[, c(1, 7, 8, 3)] if not already done
 9. Run app.R
 	* Do NOT change paths in this file.
