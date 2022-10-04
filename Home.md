@@ -29,7 +29,7 @@
 <!-- PROJECT LOGO -->
 <br />
 <div align="center">
-  <a href="https://github.com/dinobenj/GlacierPorject">
+  <a href="https://github.com/dinobenj/GlacierProject">
     <img src="/react-app/src/logo.svg" alt="Logo" width="80" height="80">
   </a>
 
@@ -172,7 +172,7 @@ _For more examples, please refer to the [Documentation](https://example.com)_
 - [ ] Feature 3
     - [ ] Nested Feature
 
-See the [open issues](https://github.com/dinobenj/GlacierPorject/issues) for a full list of proposed features (and known issues).
+See the [open issues](https://github.com/dinobenj/GlacierProject/issues) for a full list of proposed features (and known issues).
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
@@ -210,7 +210,7 @@ Distributed under the MIT License. See `LICENSE.txt` for more information.
 
 Your Name - [@Cool_Kid420](https://twitter.com/username) - email@email_client.com
 
-Project Link: [https://github.com/dinobenj/GlacierPorject](https://github.com/dinobenj/GlacierPorject)
+Project Link: [https://github.com/dinobenj/GlacierProject](https://github.com/dinobenj/GlacierProject)
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
@@ -229,16 +229,16 @@ Project Link: [https://github.com/dinobenj/GlacierPorject](https://github.com/di
 
 <!-- MARKDOWN LINKS & IMAGES -->
 <!-- https://www.markdownguide.org/basic-syntax/#reference-style-links -->
-[contributors-shield]: https://img.shields.io/github/contributors/dinobenj/GlacierPorject.svg?style=for-the-badge
-[contributors-url]: https://github.com/dinobenj/GlacierPorject/graphs/contributors
-[forks-shield]: https://img.shields.io/github/forks/dinobenj/GlacierPorject.svg?style=for-the-badge
-[forks-url]: https://github.com/dinobenj/GlacierPorject/network/members
-[stars-shield]: https://img.shields.io/github/stars/dinobenj/GlacierPorject.svg?style=for-the-badge
-[stars-url]: https://github.com/dinobenj/GlacierPorject/stargazers
-[issues-shield]: https://img.shields.io/github/issues/dinobenj/GlacierPorject.svg?style=for-the-badge
-[issues-url]: https://github.com/dinobenj/GlacierPorject/issues
-[license-shield]: https://img.shields.io/github/license/dinobenj/GlacierPorject.svg?style=for-the-badge
-[license-url]: https://github.com/dinobenj/GlacierPorject/blob/master/LICENSE.txt
+[contributors-shield]: https://img.shields.io/github/contributors/dinobenj/GlacierProject.svg?style=for-the-badge
+[contributors-url]: https://github.com/dinobenj/GlacierProject/graphs/contributors
+[forks-shield]: https://img.shields.io/github/forks/dinobenj/GlacierProject.svg?style=for-the-badge
+[forks-url]: https://github.com/dinobenj/GlacierProject/network/members
+[stars-shield]: https://img.shields.io/github/stars/dinobenj/GlacierProject.svg?style=for-the-badge
+[stars-url]: https://github.com/dinobenj/GlacierProject/stargazers
+[issues-shield]: https://img.shields.io/github/issues/dinobenj/GlacierProject.svg?style=for-the-badge
+[issues-url]: https://github.com/dinobenj/GlacierProject/issues
+[license-shield]: https://img.shields.io/github/license/dinobenj/GlacierProject.svg?style=for-the-badge
+[license-url]: https://github.com/dinobenj/GlacierProject/blob/master/LICENSE.txt
 [linkedin-shield]: https://img.shields.io/badge/-LinkedIn-black.svg?style=for-the-badge&logo=linkedin&colorB=555
 [linkedin-url]: https://linkedin.com/in/linkedin_username
 [product-screenshot]: images/screenshot.png
