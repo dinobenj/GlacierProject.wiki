@@ -193,6 +193,8 @@ See the [open issues](https://github.com/dinobenj/GlacierProject/issues) for a f
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 
+<!-- RStudio Library Package Problems -->
+Multiple times, while downloading a R library, I ran into an error where RStudio would be unable to find the right place to download it to. To remedy this, first make sure you're in the correct directory by opening and right clicking on app.R. Select "set working directory". If this doesn't work, follow the path C:\Users\User\Documents\R\win-library and deleted the 4.0/00LOCK (or whatever version you see) file.
 
 <!-- CONTRIBUTING -->
 ## Contributing
