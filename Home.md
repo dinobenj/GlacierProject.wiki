@@ -89,8 +89,8 @@ Current Features include:
  * Filtering by country and displaying the location of a glacier on a map 
  * Displaying mass change data based on recordings by the WGMS 
  * Downloading CSV files of data 
+ * Displaying raster plots of the elevation in a small area around a glacier
 
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 
 
@@ -153,6 +153,13 @@ To get a local copy up and running, follow these simple example steps.
 	* Do NOT change paths in this file.
 
 
+
+<!-- Known Issues Examples -->
+### Known Issues
+RStudio Library Package Problems:
+
+Multiple times, while downloading a R library, I ran into an error where RStudio would be unable to find the right place to download it to. In order to remedy this, first make sure you're in the correct directory by opening and right clicking on app.R. Select "set working directory". If this doesn't work, follow the path C:\Users\User\Documents\R\win-library and deleted the 4.0/00LOCK (or whatever version you see) file.
+
 <!-- USAGE EXAMPLES -->
 ## Usage
 
@@ -190,11 +197,6 @@ End of December
 
 See the [open issues](https://github.com/dinobenj/GlacierProject/issues) for a full list of proposed features (and known issues).
 
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
-
-
-<!-- RStudio Library Package Problems -->
-Multiple times, while downloading a R library, I ran into an error where RStudio would be unable to find the right place to download it to. To remedy this, first make sure you're in the correct directory by opening and right clicking on app.R. Select "set working directory". If this doesn't work, follow the path C:\Users\User\Documents\R\win-library and deleted the 4.0/00LOCK (or whatever version you see) file.
 
 <!-- CONTRIBUTING -->
 ## Contributing
@@ -210,16 +212,18 @@ Don't forget to give the project a star! Thanks again!
 4. Push to the Branch (`git push origin feature/AmazingFeature`)
 5. Open a Pull Request
 
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
-
-
 
 <!-- LICENSE -->
 ## License
 
-Distributed under the MIT License. See `LICENSE.txt` for more information.
+Distributed under the MIT License. See [LICENSE.txt](https://github.com/dinobenj/GlacierProject/blob/main/LICENSE) for more information.
 
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
+<!-- ACKNOWLEDGMENTS -->
+## Acknowledgments
+
+* []()
+* []()
+* []()
 
 
 
@@ -229,17 +233,6 @@ Distributed under the MIT License. See `LICENSE.txt` for more information.
 Your Name - [@Cool_Kid420](https://twitter.com/username) - email@email_client.com
 
 Project Link: [https://github.com/dinobenj/GlacierProject](https://github.com/dinobenj/GlacierProject)
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
-
-
-
-<!-- ACKNOWLEDGMENTS -->
-## Acknowledgments
-
-* []()
-* []()
-* []()
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
