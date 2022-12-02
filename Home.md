@@ -70,7 +70,7 @@
 
 
 <!-- ABOUT THE PROJECT -->
-## About The Project
+## About 
 
 Current Features include:
 
