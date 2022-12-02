@@ -26,7 +26,7 @@
 <h3 align="center">Glacier Project</h3>
 
   <p align="center">
-    The Glacier Project is a web application that visualizes data, satellite images, and predictions of our planets glaciers.
+    The Glacier Project is a web application that visualizes data, satellite images, and predictions of our planet's glaciers.
     <br />
     <a href="https://github.com/dinobenj/GlacierProject"><strong>Explore the docs »</strong></a>
     <br />
