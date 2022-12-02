@@ -72,8 +72,6 @@
 <!-- ABOUT THE PROJECT -->
 ## About The Project
 
-*** [![Product Name Screen Shot][product-screenshot]](https://example.com)
-
 Current Features include:
 
  * Filtering by country and displaying the location of a glacier on a map 
