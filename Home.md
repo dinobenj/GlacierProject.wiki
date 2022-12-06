@@ -18,8 +18,8 @@
 <!-- PROJECT LOGO -->
 <br />
 <div align="center">
-  ![Glacier Project Logo](https://github.com/dinobenj/GlacierProject/blob/main/glacierProjectLogo.png)
 <h3 align="center">Glacier Project</h3>
+![Glacier Project Logo](https://github.com/dinobenj/GlacierProject/blob/main/glacierProjectLogo.png)
 
   <p align="center">
     The Glacier Project is a web application that visualizes data, satellite images, and predictions of our planet's glaciers.
