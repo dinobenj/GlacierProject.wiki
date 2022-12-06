@@ -18,7 +18,7 @@
 <!-- PROJECT LOGO -->
 <br />
 <div align="center">
-  [![Glacier Project Logo](https://github.com/dinobenj/GlacierProject/blob/main/glacierProjectLogo.png)]
+  [Glacier Project Logo]
 <h3 align="center">Glacier Project</h3>
 
   <p align="center">
@@ -234,6 +234,8 @@ Project Link: [https://github.com/dinobenj/GlacierProject](https://github.com/di
 [linkedin-shield]: https://img.shields.io/badge/-LinkedIn-black.svg?style=for-the-badge&logo=linkedin&colorB=555
 [linkedin-url]: https://linkedin.com/in/linkedin_username
 [product-screenshot]: images/screenshot.png
+[Glacier Project Logo]: https://github.com/dinobenj/GlacierProject/blob/main/glacierProjectLogo.png
+
 
 [Typescript.com]: https://img.shields.io/badge/Typescript-blue?style=for-the-badge&logo=typescript&logoColor=white
 [Typescript-url]: https://www.typescriptlang.org/
@@ -245,7 +247,7 @@ Project Link: [https://github.com/dinobenj/GlacierProject](https://github.com/di
 [MongoDB-url]: https://www.mongodb.com/
 [Flask.com]: https://img.shields.io/badge/Flask-white?style=for-the-badge&logo=flask&logoColor=262626
 [Flask-url]: https://flask.palletsprojects.com/en/2.2.x/
-[tgplogo]: https://github.com/dinobenj/GlacierProject/blob/main/glacierProjectLogo.png
+
 Footer
 © 2022 GitHub, Inc.
 Footer navigation
