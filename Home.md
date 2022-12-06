@@ -215,7 +215,7 @@ Distributed under the MIT License. See [LICENSE.txt](https://github.com/dinobenj
 <!-- CONTACT -->
 ## Contact
 
-Your Name - [@Cool_Kid420](https://twitter.com/username) - email@email_client.com
+Your Name - [@Cool_Kid420](https://twitter.com/username) - dino.benj11@gmail.com
 
 Project Link: [https://github.com/dinobenj/GlacierProject](https://github.com/dinobenj/GlacierProject)
 
