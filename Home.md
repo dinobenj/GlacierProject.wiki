@@ -18,9 +18,7 @@
 <!-- PROJECT LOGO -->
 <br />
 <div align="center">
-  <a href="https://github.com/dinobenj/GlacierProject">
   ![Glacier Project Logo](https://github.com/dinobenj/GlacierProject/blob/main/glacierProjectLogo.png)
-  </a>
 <h3 align="center">Glacier Project</h3>
 
   <p align="center">
