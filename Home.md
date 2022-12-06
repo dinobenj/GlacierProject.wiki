@@ -1,4 +1,4 @@
-
+![Glacier Project Logo](https://github.com/dinobenj/GlacierProject/blob/main/glacierProjectLogo.png)
 <!-- PROJECT SHIELDS -->
 <!--
 *** I'm using markdown "reference style" links for readability.
@@ -19,9 +19,7 @@
 <!-- PROJECT LOGO -->
 <br />
 <div align="center">
-  <a href="https://github.com/dinobenj/GlacierProject">
-    <img src="glacierProjectLogo.png" alt="Glacier Project Logo" width="80" height="80">
-  </a>
+  ![Glacier Project Logo](https://github.com/dinobenj/GlacierProject/blob/main/glacierProjectLogo.png)
 
 <h3 align="center">Glacier Project</h3>
 
