@@ -249,6 +249,7 @@ Project Link: [https://github.com/dinobenj/GlacierProject](https://github.com/di
 [MongoDB-url]: https://www.mongodb.com/
 [Flask.com]: https://img.shields.io/badge/Flask-white?style=for-the-badge&logo=flask&logoColor=262626
 [Flask-url]: https://flask.palletsprojects.com/en/2.2.x/
+[tgplogo]: https://github.com/dinobenj/GlacierProject/blob/main/glacierProjectLogo.png
 Footer
 © 2022 GitHub, Inc.
 Footer navigation
