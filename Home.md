@@ -148,10 +148,10 @@ RStudio Library Package Problems:
 Multiple times, while downloading a R library, I ran into an error where RStudio would be unable to find the right place to download it to. In order to remedy this, first make sure you're in the correct directory by opening and right clicking on app.R. Select "set working directory". If this doesn't work, follow the path C:\Users\User\Documents\R\win-library and deleted the 4.0/00LOCK (or whatever version you see) file.
 
 <!-- USAGE EXAMPLES -->
-<!-- ## Usage -->
+<!-- ## Usage
 
 
-<!-- <p align="right">(<a href="#readme-top">back to top</a>)</p> -->
+<p align="right">(<a href="#readme-top">back to top</a>)</p> -->
 
 
 
@@ -202,12 +202,12 @@ Don't forget to give the project a star! Thanks again!
 
 Distributed under the MIT License. See [LICENSE.txt](https://github.com/dinobenj/GlacierProject/blob/main/LICENSE) for more information.
 
-<!-- ACKNOWLEDGMENTS -->
+<!-- ACKNOWLEDGMENTS
 ## Acknowledgments
 
 * []()
 * []()
-* []()
+* []()  -->
 
 
 
