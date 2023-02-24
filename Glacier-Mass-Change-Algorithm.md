@@ -15,3 +15,28 @@ Postman is an API platform that allows us to access and visualize Nasa’s GPM D
 For more information on these parameters, see the GPM API Documentation page.
 
 From Postman, the GPM API gives us a JSON file, which contains links to the precipitation data in several forms under the “items” section. We are interested in the link for the GeoTIFF file format.
+
+## Retrieving Data in R using the HTTR Package
+
+HTTR is a package for R that allows us to access data from the http protocol in R. HTTR can be used for “get” requests to API, similar to “get” requests in Postman. Potential requests in R using HTTR can be visualized in Postman. 
+
+### To “get” request using HTTR:
+
+dat <- GET (“https:[insert API access link here]”, query = list ([insert query parameters here]))
+
+The API access link can be found in the API’s documentation. For the GPM API, we use "https://pmmpublisher.pps.eosdis.nasa.gov/opensearch".
+The query parameters specify the data you are requesting from the API. See the Postman Wiki information above for more information.
+
+### To check if the “get” request was successful:
+
+warn_for_status(dat)
+stop_for_status(dat)
+
+Warn for status will throw a warning that the request was not successful. Stop for status will terminate the program if the request was not successful.
+
+### To visualize in a clean format what our API data contains in R (JSON files only):
+str(content(dat, "parsed"))
+
+### To visualize what our API data looks like in R (messy format, does not have to be a JSON file):
+content(dat)
+
