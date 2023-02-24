@@ -29,8 +29,8 @@ The query parameters specify the data you are requesting from the API. See the P
 
 ### To check if the “get” request was successful:
 
-warn_for_status(dat)
-stop_for_status(dat)
+* warn_for_status(dat)
+* stop_for_status(dat)
 
 Warn for status will throw a warning that the request was not successful. Stop for status will terminate the program if the request was not successful.
 
