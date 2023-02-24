@@ -1,4 +1,4 @@
-Receiving Data from NASA’s Global Precipitation Measurement System (GPM):
+# Receiving Data from NASA’s Global Precipitation Measurement System (GPM):
 
 In order to get snowfall data for a specific glacier, we send a call to [the GPM API](https://pmmpublisher.pps.eosdis.nasa.gov/swagger/index.html) with the date, latitude and longitude of the glacier, and type of precipitation (in this case, precip_30mn_frozen). Data is returned in the form of a JSON file, from which we can extract a GeoTIFF file that contains the precipitation accumulation visualized within the area.
 
