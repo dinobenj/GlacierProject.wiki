@@ -7,8 +7,8 @@ GeoTIFF files are an extension of TIFF files (which stands for Tagged Image File
 ## Retrieving API Data via Postman
 
 Postman is an API platform that allows us to access and visualize Nasa’s GPM Data. In Postman, you can create a collection to store the commands/requests you have made to the API. In your collection, there is a bar which allows you to insert the API link and interact with the API. We are using the “get” command to retrieve data from the GPM API. Postman also allows you to input query parameters to specify the data you are asking the API for. In regards to the GPM API data, we use the parameters: 
-	* q = precip_30mn
-	* lat = [insert value here]
+1. q = precip_30mn
+* lat = [insert value here]
 	* long = [insert value here]
 	* startTime = [insert date here]
 	* endTime = [insert date here]
