@@ -40,3 +40,12 @@ str(content(dat, "parsed"))
 ### To visualize what our API data looks like in R (messy format, does not have to be a JSON file):
 content(dat)
 
+## Analyze GeoTIFF files using GDAL
+
+GDAL is a package for multiple programming languages that can interpret GeoTIFF files. Currently, we are using GDAL in R to open GeoTIFF files and show its content. GDAL also contains methods to interpret and analyze GeoTIFF data.
+
+### To install GDAL for R: 
+install(“rgdal”)
+
+### To install GDAL for Python:
+https://gdal.org/download.html
