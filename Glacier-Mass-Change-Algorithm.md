@@ -4,7 +4,7 @@ In order to get snowfall data for a specific glacier, we send a call to [the GPM
 
 GeoTIFF files are an extension of TIFF files (which stands for Tagged Image File Format). Like TIFF, GeoTIFF is a raster graphic file type, only GeoTIFF makes use of TIFF layers in order to store geological metadata alongside the raw data. As a result, GeoTIFF files tend to be large, but they’re an effectively “lossless” way of compressing and sending data, and all information is contained within one file.
 
-### Current Approach: Retrieving and Opening API Data in Python
+# Current Approach: Retrieving and Opening API Data in Python
 
 ## Package for Calling API in Python: Requests
 requests.get(link, params=query) to call API 	
@@ -17,17 +17,17 @@ requests.get(link, params=query) to call API
 
 ## Graphing Data from the GeoTiff file 
 The GeoTiff graphing code is modeled off of the National Snow and Ice Data Center’s GeoTiff Analysis in Python (See https://nsidc.org/data/user-resources/help-center/do-you-have-sample-code-read-geotiffs for more information. This link also includes code to open API data in IDL and MATLAB). 
-# Necessary Packages:
+### Necessary Packages:
 * Rasterio: package to open, interpret, and create raster files (such as GeoTiff), has a dependency on GDAL (must have both installed)
 ** installation link: https://rasterio.readthedocs.io/en/stable/quickstart.html#reading-raster-data
 * Affine: package to perform affine transformations on data (preserve shape without spacial awareness), transforms raster layers into information that matplotlib can understand
 ** installation link: https://pypi.org/project/affine/
 * Matplotlib: package to create high-quality graphs in Python
 ** installation link: https://matplotlib.org/
-# How our code works 
+### How our code works 
 * This code is written in the api_call_python_only.py file on the Precipitation API Call Branch.
 * The get_geotiff function calls the API and parses the response to return a GeoTiff file that contains the precipitation data for a specific latitude and longitude. 
-In the main code
+#### In the main code
 * Rasterio is used to open the GeoTiff as a raster object
 * The data is transformed using Affine
 * The data is scaled to make it more visually appealing 
