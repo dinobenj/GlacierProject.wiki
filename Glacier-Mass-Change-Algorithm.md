@@ -4,6 +4,37 @@ In order to get snowfall data for a specific glacier, we send a call to [the GPM
 
 GeoTIFF files are an extension of TIFF files (which stands for Tagged Image File Format). Like TIFF, GeoTIFF is a raster graphic file type, only GeoTIFF makes use of TIFF layers in order to store geological metadata alongside the raw data. As a result, GeoTIFF files tend to be large, but they’re an effectively “lossless” way of compressing and sending data, and all information is contained within one file.
 
+### Current Approach: Retrieving and Opening API Data in Python
+
+## Package for Calling API in Python: Requests
+requests.get(link, params=query) to call API 	
+* Query is a dictionary that matches different query parameters with values to request specifically 
+
+## Data cleaning
+* convert API response to a JSON file (using .json() function)
+* open JSON response file as a dictionary in Python
+* parse dictionary to find the GeoTiff file representation of the precipitation data
+
+## Graphing Data from the GeoTiff file 
+The GeoTiff graphing code is modeled off of the National Snow and Ice Data Center’s GeoTiff Analysis in Python (See https://nsidc.org/data/user-resources/help-center/do-you-have-sample-code-read-geotiffs for more information. This link also includes code to open API data in IDL and MATLAB). 
+# Necessary Packages:
+* Rasterio: package to open, interpret, and create raster files (such as GeoTiff), has a dependency on GDAL (must have both installed)
+** installation link: https://rasterio.readthedocs.io/en/stable/quickstart.html#reading-raster-data
+* Affine: package to perform affine transformations on data (preserve shape without spacial awareness), transforms raster layers into information that matplotlib can understand
+** installation link: https://pypi.org/project/affine/
+* Matplotlib: package to create high-quality graphs in Python
+** installation link: https://matplotlib.org/
+# How our code works 
+* This code is written in the api_call_python_only.py file on the Precipitation API Call Branch.
+* The get_geotiff function calls the API and parses the response to return a GeoTiff file that contains the precipitation data for a specific latitude and longitude. 
+In the main code
+* Rasterio is used to open the GeoTiff as a raster object
+* The data is transformed using Affine
+* The data is scaled to make it more visually appealing 
+* Matplotlib is used to create “color buckets” for raster layers
+* Finally, the graph is created and shown on the screen
+** There are also some aesthetic changes made in this portion of the code
+
 ## Retrieving API Data via Postman
 
 Postman is an API platform that allows us to access and visualize Nasa’s GPM Data. In Postman, you can create a collection to store the commands/requests you have made to the API. In your collection, there is a bar which allows you to insert the API link and interact with the API. We are using the “get” command to retrieve data from the GPM API. Postman also allows you to input query parameters to specify the data you are asking the API for. In regards to the GPM API data, we use the parameters: 
