@@ -156,7 +156,7 @@ Multiple times, while downloading a R library, I ran into an error where RStudio
 
 
 <!-- ROADMAP F22 -->
-## Roadmap
+## Roadmap Fall 2022
 
 End of September:
 - Agree on a frontend design
