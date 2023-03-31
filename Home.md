@@ -76,7 +76,7 @@ Current Features include:
  * Displaying mass change data based on recordings by the WGMS 
  * Downloading CSV files of data 
  * Displaying raster plots of the elevation in a small area around a glacier
- * Viewing centimeters of precipitation within an area centered at a given longitude and latitude 
+ * Viewing precipitation within an area at a given longitude and latitude 
 
 
 
