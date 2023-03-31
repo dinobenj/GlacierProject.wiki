@@ -1,6 +1,6 @@
 ## Receiving Data from NASA’s Global Precipitation Measurement System (GPM):
 
-In order to get snowfall data for a specific glacier, we send a call to [the GPM API](https://pmmpublisher.pps.eosdis.nasa.gov/swagger/index.html) with the date, latitude and longitude of the glacier, and type of precipitation (in this case, precip_30mn_frozen). Data is returned in the form of a JSON file, from which we can extract a GeoTIFF file that contains the precipitation accumulation visualized within the area.
+In order to get snowfall data for a specific glacier, we send a call to [the GPM API](https://pmmpublisher.pps.eosdis.nasa.gov/swagger/index.html) with the date, latitude and longitude of the glacier, and type of precipitation (in this case, precip_30mn_frozen). This gives us snowfall in millimeters for a certain area over the past 30 minutes. Data is returned in the form of a JSON file, from which we can extract a GeoTIFF file that contains the precipitation accumulation visualized within the area.
 
 GeoTIFF files are an extension of TIFF files (which stands for Tagged Image File Format). Like TIFF, GeoTIFF is a raster graphic file type, only GeoTIFF makes use of TIFF layers in order to store geological metadata alongside the raw data. As a result, GeoTIFF files tend to be large, but they’re an effectively “lossless” way of compressing and sending data, and all information is contained within one file.
 
@@ -13,22 +13,19 @@ requests.get(link, params=query) to call API
 ## Data cleaning
 * convert API response to a JSON file (using .json() function)
 * open JSON response file as a dictionary in Python
-* parse dictionary to find the GeoTiff file representation of the precipitation data
+* parse dictionary to find the GeoTIFF file representation of the precipitation data
 
-## Graphing Data from the GeoTiff file 
-The GeoTiff graphing code is modeled off of the National Snow and Ice Data Center’s GeoTiff Analysis in Python (See https://nsidc.org/data/user-resources/help-center/do-you-have-sample-code-read-geotiffs for more information. This link also includes code to open API data in IDL and MATLAB). 
+## Graphing Data from the GeoTIFF file 
+The GeoTIFF graphing code is modeled off of the National Snow and Ice Data Center’s GeoTIFF Analysis in Python ([See here for more information.](https://nsidc.org/data/user-resources/help-center/do-you-have-sample-code-read-geotiffs) This link also includes code to open API data in IDL and MATLAB). 
 ### Necessary Packages:
-* Rasterio: package to open, interpret, and create raster files (such as GeoTiff), has a dependency on GDAL (must have both installed)
-** installation link: https://rasterio.readthedocs.io/en/stable/quickstart.html#reading-raster-data
-* Affine: package to perform affine transformations on data (preserve shape without spacial awareness), transforms raster layers into information that matplotlib can understand
-** installation link: https://pypi.org/project/affine/
-* Matplotlib: package to create high-quality graphs in Python
-** installation link: https://matplotlib.org/
+* [Rasterio:](https://rasterio.readthedocs.io/en/stable/quickstart.html#reading-raster-data) package to open, interpret, and create raster files (such as GeoTIFF), has a dependency on GDAL (must have both installed)
+* [Affine:](https://pypi.org/project/affine/) package to perform affine transformations on data (preserve shape without spatial awareness), transforms raster layers into information that Matplotlib can understand
+* [Matplotlib:](https://matplotlib.org/) package to create high-quality graphs in Python
 ### How our code works 
 * This code is written in the api_call_python_only.py file on the Precipitation API Call Branch.
-* The get_geotiff function calls the API and parses the response to return a GeoTiff file that contains the precipitation data for a specific latitude and longitude. 
+* The get_geotiff function calls the API and parses the response to return a GeoTIFF file that contains the precipitation data for a specific latitude and longitude. 
 #### In the main code
-* Rasterio is used to open the GeoTiff as a raster object
+* Rasterio is used to open the GeoTIFF as a raster object
 * The data is transformed using Affine
 * The data is scaled to make it more visually appealing 
 * Matplotlib is used to create “color buckets” for raster layers
