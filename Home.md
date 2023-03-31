@@ -77,6 +77,7 @@ Current Features include:
  * Displaying mass change data based on recordings by the WGMS 
  * Downloading CSV files of data 
  * Displaying raster plots of the elevation in a small area around a glacier
+ * Viewing centimeters of precipitation within an area centered at a given longitude and latitude 
 
 
 
@@ -237,7 +238,6 @@ Project Link: [https://github.com/dinobenj/GlacierProject](https://github.com/di
 [linkedin-url]: https://linkedin.com/in/linkedin_username
 [product-screenshot]: images/screenshot.png
 [Glacier Project Logo]: https://github.com/dinobenj/GlacierProject/blob/main/glacierProjectLogo.png
-
 
 [Typescript.com]: https://img.shields.io/badge/Typescript-blue?style=for-the-badge&logo=typescript&logoColor=white
 [Typescript-url]: https://www.typescriptlang.org/
