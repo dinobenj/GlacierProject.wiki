@@ -155,7 +155,7 @@ Multiple times, while downloading a R library, I ran into an error where RStudio
 
 
 
-<!-- ROADMAP -->
+<!-- ROADMAP F22 -->
 ## Roadmap
 
 End of September:
@@ -177,7 +177,6 @@ End of December
 - UI update
 - Display satellite images with highlights on app for each glacier
 - Deploy* (BIIIIIIG astrix) 
-
 
 See the [open issues](https://github.com/dinobenj/GlacierProject/issues) for a full list of known issues.
 
