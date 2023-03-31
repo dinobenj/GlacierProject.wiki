@@ -11,7 +11,6 @@
 [![Stargazers][stars-shield]][stars-url]
 [![Issues][issues-shield]][issues-url]
 [![MIT License][license-shield]][license-url]
-[![LinkedIn][linkedin-shield]][linkedin-url]
 
 
 
@@ -148,6 +147,8 @@ RStudio Library Package Problems:
 
 Multiple times, while downloading a R library, I ran into an error where RStudio would be unable to find the right place to download it to. In order to remedy this, first make sure you're in the correct directory by opening and right clicking on app.R. Select "set working directory". If this doesn't work, follow the path C:\Users\User\Documents\R\win-library and deleted the 4.0/00LOCK (or whatever version you see) file.
 
+See the [open issues](https://github.com/dinobenj/GlacierProject/issues) for a full list of known issues.
+
 <!-- USAGE EXAMPLES -->
 <!-- ## Usage
 
@@ -159,27 +160,37 @@ Multiple times, while downloading a R library, I ran into an error where RStudio
 <!-- ROADMAP F22 -->
 ## Roadmap Fall 2022
 
-End of September:
+By the end of September:
 - Agree on a frontend design
 - Agree on and transfer all data to server
 - Create a better onboarding guide
 
-End of October:
+By the end of October:
 - Create scripts that predict glacier mass based on scientific models
 - Display satellite data from OpenGeo API
 - Improve API
 - Bug fixes
 
-End of November:
+By the end of November:
 - Continue to refine October goals and begin implementation of December goals
 
-End of December
+By the end of December
 - Implement and display glacier mass predictions on app
 - UI update
 - Display satellite images with highlights on app for each glacier
 - Deploy* (BIIIIIIG astrix) 
 
-See the [open issues](https://github.com/dinobenj/GlacierProject/issues) for a full list of known issues.
+<!-- ROADMAP S23 -->
+## Roadmap Spring 2023
+
+By the end of January:
+
+By the end of February:
+
+By the end of March:
+
+By April 11th:
+
 
 
 <!-- CONTRIBUTING -->
@@ -202,19 +213,12 @@ Don't forget to give the project a star! Thanks again!
 
 Distributed under the MIT License. See [LICENSE.txt](https://github.com/dinobenj/GlacierProject/blob/main/LICENSE) for more information.
 
-<!-- ACKNOWLEDGMENTS
-## Acknowledgments
-
-* []()
-* []()
-* []()  -->
-
 
 
 <!-- CONTACT -->
 ## Contact
 
-Your Name - [@Cool_Kid420](https://twitter.com/username) - dino.benj11@gmail.com
+Ben Dennison - [@Cool_Kid420](https://twitter.com/username) - dino.benj11@gmail.com
 
 Project Link: [https://github.com/dinobenj/GlacierProject](https://github.com/dinobenj/GlacierProject)
 
