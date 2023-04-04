@@ -102,7 +102,7 @@ To get a local copy up and running, follow these simple example steps.
  * GitHub Desktop: used to assess repository for cloning, branching, etc.
 	* Download at https://desktop.github.com/ 
 	* Login and set repository to https://github.com/dinobenj/GlacierProject
-	* Clone repository through Git Bash:
+	* Clone repository through GitHub Desktop or Git Bash:
 	  ```sh
 	  $ git clone https://github.com/dinobenj/GlacierProject
 	  ```
