@@ -160,21 +160,21 @@ See the [open issues](https://github.com/dinobenj/GlacierProject/issues) for a f
 <!-- ROADMAP F22 -->
 ## Roadmap Fall 2022
 
-By the end of September:
+End of September:
 - Agree on a frontend design
 - Agree on and transfer all data to server
 - Create a better onboarding guide
 
-By the end of October:
+End of October:
 - Create scripts that predict glacier mass based on scientific models
 - Display satellite data from OpenGeo API
 - Improve API
 - Bug fixes
 
-By the end of November:
+End of November:
 - Continue to refine October goals and begin implementation of December goals
 
-By the end of December
+End of December
 - Implement and display glacier mass predictions on app
 - UI update
 - Display satellite images with highlights on app for each glacier
@@ -183,14 +183,25 @@ By the end of December
 <!-- ROADMAP S23 -->
 ## Roadmap Spring 2023
 
-By the end of January:
+End of January:
+- Onboarding
 
-By the end of February:
+End of February
+- Find deployment solution
+- Start/Finish glacier mass balance model
+- Continue RShiny Development
+- Start Login page/data request form
+- Work on REST API
+- Work on deployment/github actions
 
-By the end of March:
+End of March
+- Add data request form
+- Finish Login page
+- Finish REST API
+- Finish Deployment
 
-By April 11th:
-
+End of April
+- Wrap up all projects and general bug fixes
 
 
 <!-- CONTRIBUTING -->
